@@ -8,14 +8,14 @@ VCT监控室是一款免费、非商业、非官方的《无畏契约》多路�
 
 ## 下载 v1.3.0
 
-- **发行包（ZIP）**：[VCT-Monitor-v1.3.0-win-x64.zip](https://github.com/fsisiiilm/vct-monitor-releases/releases/download/v1.3.0/VCT-Monitor-v1.3.0-win-x64.zip)（45,976,881 字节，约 43.85 MiB）
+- **发行包（ZIP）**：[VCT-Monitor-v1.3.0-win-x64.zip](https://github.com/fsisiiilm/vct-monitor-releases/releases/download/v1.3.0/VCT-Monitor-v1.3.0-win-x64.zip)（45,978,585 字节，约 43.85 MiB）
 - **SHA256 校验文件**：[VCT-Monitor-v1.3.0-win-x64.zip.sha256](https://github.com/fsisiiilm/vct-monitor-releases/releases/download/v1.3.0/VCT-Monitor-v1.3.0-win-x64.zip.sha256)
 - **Release 页面**：<https://github.com/fsisiiilm/vct-monitor-releases/releases/tag/v1.3.0>
 
 ZIP 的 SHA256：
 
 ```text
-2bdd42b918c6f56fbb39a20eadc59f32aaf6af063734c334d96388dad2523f54
+ca7f65739b658372025c75a52769597a104f43116afda37d8a242b5cb4a7fb40
 ```
 
 > 只从本仓库的 Release 页面下载。本项目免费，如在其他渠道被收费请勿付款。GitHub Release 页面自动生成的 “Source code” 压缩包只是本发行说明仓库的文档，不是 Windows 程序；请下载上面的 `VCT-Monitor-v1.3.0-win-x64.zip`。
@@ -26,7 +26,7 @@ ZIP 的 SHA256：
    ```powershell
    Get-FileHash .\VCT-Monitor-v1.3.0-win-x64.zip -Algorithm SHA256
    ```
-   结果应为 `2bdd42b918c6f56fbb39a20eadc59f32aaf6af063734c334d96388dad2523f54`。
+   结果应为 `ca7f65739b658372025c75a52769597a104f43116afda37d8a242b5cb4a7fb40`。
 2. 将 ZIP **完整解压**到普通文件夹（不要在压缩软件窗口里直接运行）。
 3. 双击 `启动 VCT监控室.bat`，保持命令行窗口开启。
 4. 浏览器打开 `http://localhost:3000/`（默认会自动打开）。首次会弹出精简版《使用须知》，确认后不再自动弹出，可在“使用帮助”中重看。
@@ -50,7 +50,7 @@ ZIP 的 SHA256：
 - **B 站游客清晰度以平台实际返回为准**：可能为超清 720P，也可能为原画等更高档位，不同直播间、时间与平台策略下结果可能不同；页面只展示真实返回档位，不会强行切换。公开弹幕无需登录。
 - **不保证观看时长/亲密度**：本版本不调用 B 站观看心跳、观看时长、亲密度或直播间任务上报接口；通过本工具观看不等同于官方客户端或官方网页直播间观看，请使用官方渠道完成观看任务。
 - **抖音为本地实验性直连**：未获官方授权，可能因平台改版、签名过期或风控失效；1–5 路自动 HD1、6 路及以上自动 SD1，手动优先，仅验证到 6 路；暂不支持抖音弹幕。PK 画面由抖音平台合成，本工具只播放平台实际返回的公开流，不拆分双方，也不保证 PK 期间可用。
-- **虎牙、斗鱼的部分直播间存在播放失败问题**：可能因签名、防盗链、CDN 403、平台改版或网络限制无法播放；其他平台也可能因平台接口变化失败。请尝试“打开原直播间”。
+- **虎牙、斗鱼部分直播间仍可能播放失败**：可能因平台 CDN 403/404、防盗链、平台改版或网络限制无法播放；其他平台也可能因平台接口变化失败。虎牙会按平台有效期生成签名，并在平台提供的候选 CDN 间有限回退，全部不可用时会给出提示并停止自动重试；请尝试“打开原直播间”。
 - 本工具不提供录播下载、去广告/去水印、视频代理/转码，也不绕过登录、付费、地区限制或 DRM。
 - 本项目与 Riot Games、腾竞体育、各直播平台及 PEL监控室均无官方关联；直播内容、主播头像/名称、平台商标归各自权利人所有。
 
